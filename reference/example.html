@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang=«ru»>
+<head>
+    <meta charset=«UTF-8»>
+    <title>Профессиональная чистка / Услуги и цены / Стоматология ДентАрт</title>
+<style>
+body{
+    margin: 0;
+}
+main{
+    padding: 30px;
+}
+header{
+    background: #a40037;
+}
+header nav ul li{
+    padding-left: 0px;
+}
+header nav ul li{
+    list-style: none;
+    display: inline-block;
+}
+li.current a{
+    color: #1425dc;
+}
+header nav li.current a{
+    padding: 2px 6px;
+    color: white;
+    text-decoration: none;
+    background-color: #39dc14;
+}
+a{
+    color:black;
+}
+a:hover{
+    color: crimson;
+}
+a:active{
+    color: #ffae19;
+}
+a:visited{
+    color: #a2a2a2;
+}
+a:link{
+    color: #ffffff;
+}
+section{
+    max-width: 1440px;
+    border: 2px solid #c9c9c9;
+}
+section.map{
+    width: 100%;
+    background: 100%;
+}
+form{
+    background: #39dc14;
+    padding: 20px;
+    border-radius: 12px;
+    width: 500px;
+
+}
+input[type=«text»], textarea{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+textarea{
+    height: 150px;
+}
+input[type=«submit»]{
+    padding: 16px 32px;
+    background: #1425dc;
+    color: white;
+    border-radius: 12px;
+    border: 0px;
+    font-size: 16px;
+    margin-top: 10px;
+
+}
+
+</style>
+</head>
+<body>
+<header>
+    <img src=«https://se.ifmo.ru/~kuchin/YIT.svg» width=«200» alt=«Логотип ДентАрт»>
+    <nav>
+        <ul>
+            <li><a href=«index.html»>Главная</a></li>
+            <li class=«current»><a href=«service-price.html»>Услуги&nbsp;и&nbsp;цены</a></li> <!— Выедение активной вкладки, ссылка не должна вести сама на себя —>
+            <li><a href=«staff.html»>Врачи</a></li>
+            <li><a href=«about.html»>О&nbsp;клинике</a></li> <!— Неразрыные пробелы —>
+            <li><a href=«reviews.html»>Отзывы</a></li>
+            <li><a href=«contacts.html»>Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+    <h1>Профессиональная чистка зубов</h1>
+    </section>
+    <section class=«feedback_form»>
+        <form action=«https://se.ifmo.ru/~kuchin/fake-backend.php»>
+            Ваше имя<br>
+            <input type=«text» name=«name»><br>
+
+            Контакты *<br>
+            <input type=«text» name=«contacts» required><br>
+
+            Комментарий<br>
+            <textarea name=«message»></textarea><br>
+
+            <input type =«checkbox» required>Согласен с<a href=«pol.html» style=«color:#0066cc»>политикой обработки персональных данных</a><br>
+
+            <input type = «submit»>
+        </form>
+    </section>
+
+    <section class=«markup»>
+    <p>Профессиональная чистка зубов — это комплекс процедур по очищению зубов от отложений, которую проводит врач-стоматолог в клинике. Она включает:</p>
+    <ul>
+        <li>снятие налета</li>
+        <li>удаление зубного камня</li>
+        <li>выведение пигментации</li>
+    </ul>
+    </section>
+    <section class=«map»>
+        <iframe title=«video-player» src=«https:/player.vimeo.com/video/12786262»>
+        </iframe>
+    </section>
+</main>
+<footer>
+
+</footer>
+</body>
+</html>
