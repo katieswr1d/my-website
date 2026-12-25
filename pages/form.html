@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Бронирование тура — Young &amp; Arctic</title>
+    <link rel="icon" href="data:,">
+    <meta name="description" content="Заявка на бронирование тура по Кольскому полуострову с Young &amp; Arctic.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/booking.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/contact.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="../index.html" aria-label="Young & Arctic — главная">Young &amp; Arctic</a>
+        <a class="button" href="form.html" aria-current="page">Забронировать<span>&nbsp;тур</span></a>
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню"></button>
+        <nav id="navigation" aria-label="Основное меню">
+            <ul>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="tours.html">Туры</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="map.html">Карта</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form class="contact" aria-labelledby="contact-title">
+            <h1 id="contact-title">Увидеть максимум с нами</h1>
+            <p class="notice">Оставьте ваш номер телефона или email.<br>Мы свяжемся с вами для уточнения деталей</p>
+            <div class="fields">
+                <label>Ваше имя <span>*</span>
+                    <input type="text" autocomplete="name" required>
+                </label>
+                <label>E-mail <span>*</span>
+                    <input type="email" autocomplete="email" required>
+                </label>
+            </div>
+            <label>Комментарий <span>*</span>
+                <textarea placeholder="Введите текст" required></textarea>
+            </label>
+            <label class="consent">
+                <input type="checkbox" required>
+                <span>Этот сайт использует антиспам фильтр. Оставляя комментарий, вы соглашаетесь с <strong>Политикой конфиденциальности</strong>.</span>
+            </label>
+            <button type="submit" class="button button-blue" disabled>Отправить</button>
+            <p role="status"></p>
+        </form>
+    </main>
+    <footer>
+        <p><span>Young &amp; Arctic</span>2026, All Rights Reserved</p>
+        <address>
+            <a href="tel:+79643659755">Tel <span>+7 (964) 365-97-55</span></a>
+            <a href="mailto:hi@youngandarctic.ru">Mail <span>hi@youngandarctic.ru</span></a>
+        </address>
+    </footer>
+</body>
+</html>

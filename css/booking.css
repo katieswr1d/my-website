@@ -1,0 +1,61 @@
+body {
+    background: var(--paper) url("../assets/icons/booking-lines.svg") center 70px / min(100%, 1440px) 1008px no-repeat;
+}
+
+main {
+    padding: 91px 20px 205px;
+}
+
+.contact {
+    min-height: 761px;
+}
+
+.contact .notice {
+    color: #666;
+    font-size: 20px;
+    border-left-width: 4px;
+    padding-left: 28px;
+}
+
+.contact label:not(.consent) {
+    color: #999;
+}
+
+.consent input:not(:checked) {
+    box-shadow: 0 2px 4px #2a20cf33;
+}
+
+@media (min-width: 1101px) {
+    main {
+        padding-left: 36px;
+    }
+
+    .site-header {
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 940px) {
+    body {
+        background: #eeefec;
+    }
+
+    main {
+        padding: 30px 0;
+    }
+
+    main .contact {
+        margin: auto;
+        padding-bottom: 23px;
+    }
+
+    .contact .notice {
+        font-size: 14px;
+        padding-left: 10px;
+        border-left-width: 2px;
+    }
+
+    .contact .consent {
+        margin-bottom: 16px;
+    }
+}
