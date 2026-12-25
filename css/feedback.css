@@ -1,0 +1,185 @@
+@media (min-width: 1101px) {
+    .site-header {
+        margin-top: 24px;
+        min-height: 86px;
+    }
+
+}
+
+main {
+    width: min(93.4%, 1345px);
+    margin: 105px auto 164px;
+    color: black;
+}
+
+h1, h2 {
+    font-size: 40px;
+    line-height: 1;
+    text-align: left;
+    text-transform: none;
+    color: inherit;
+}
+
+h1, .invitation h2 {
+    text-transform: uppercase;
+}
+
+main > p {
+    margin: 17px 0 77px;
+}
+
+article {
+    display: grid;
+    grid-template-columns: 383px 1fr;
+    align-items: center;
+    background: white;
+}
+
+article + article {
+    margin-top: 60px;
+}
+
+article video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 383 / 488;
+    object-fit: cover;
+}
+
+article video.started {
+    object-fit: contain;
+    background: black;
+}
+
+.review {
+    padding: 36px min(5vw, 72px);
+    min-width: 0;
+}
+
+.review h2 {
+    color: var(--blue);
+    margin-bottom: 24px;
+}
+
+.review h2::first-letter {
+    text-transform: uppercase;
+}
+
+blockquote {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.invitation {
+    max-width: 1070px;
+    margin: 108px auto 0;
+    padding: 49px 40px;
+    background: url("../assets/icons/feedback-oval.svg") center / 100% 100% no-repeat;
+}
+
+.invitation h2 {
+    text-align: center;
+    margin-bottom: 58px;
+}
+
+
+@media (max-width: 1150px) {
+    main {
+        margin: 64px auto 90px;
+        font-size: 18px;
+    }
+
+    main > p {
+        margin-bottom: 44px;
+    }
+
+    article {
+        grid-template-columns: 35% 1fr;
+    }
+
+    article video {
+        height: 100%;
+        min-height: 0;
+    }
+
+    .review {
+        padding: 28px;
+    }
+
+    .review h2 {
+        font-size: 32px;
+    }
+
+    .invitation {
+        margin-top: 60px;
+    }
+
+}
+
+@media (max-width: 800px) {
+    main {
+        width: min(100% - 40px, 480px);
+        margin: 32px auto;
+        font-size: 16px;
+        line-height: 1.25;
+    }
+
+    h1 {
+        font-size: 33px;
+        line-height: 39px;
+    }
+
+    main > p {
+        margin: 12px 0 25px;
+    }
+
+    article {
+        display: block;
+    }
+
+    article video {
+        height: auto;
+        aspect-ratio: 320 / 408;
+    }
+
+    article + article {
+        margin-top: 24px;
+    }
+
+    .review {
+        padding: 16px;
+    }
+
+    .review h2 {
+        font-size: 27px;
+        line-height: 37px;
+        margin-bottom: 12px;
+    }
+
+    .review h2 span {
+        display: none;
+    }
+
+    .invitation {
+        background: none;
+        padding: 10px 0 16px;
+        margin-top: 32px;
+    }
+
+    .invitation h2 {
+        font-size: 24px;
+        line-height: 1.255;
+        margin-bottom: 18px;
+    }
+
+    .invitation h2 span {
+        display: block;
+    }
+
+    .invitation .button {
+        width: 100%;
+        min-height: 46px;
+        font-size: 16px;
+    }
+
+}
