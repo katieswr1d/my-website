@@ -13,6 +13,12 @@ contactForm.addEventListener('input', (event) => {
 
 contactForm.addEventListener('submit', (event) => {
     event.preventDefault();
+    
+    // Засчитываем цель в Яндекс Метрике
+    if (typeof ym === 'function') {
+        ym(115702382, 'reachGoal', 'form_submit');
+    }
+    
     statusMessage.textContent = 'Заявка не отправлена. Отправка через сайт пока недоступна. Напишите нам на hi@youngandarctic.ru.';
 });
 
