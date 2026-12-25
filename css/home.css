@@ -283,7 +283,7 @@ h3 {
     }
 
     .stats ul {
-        display: grid;
+        flex-direction: column;
         gap: 26px;
         width: 100%;
         font-size: 17.2px;
