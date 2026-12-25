@@ -1,0 +1,397 @@
+@media (min-width: 1101px) {
+    .site-header {
+        margin-top: 24px;
+    }
+
+}
+
+main {
+    width: min(93.26%, 1343px);
+    margin: 51px auto 405px;
+}
+
+h1, h2 {
+    font-size: 40px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: black;
+}
+
+.founder {
+    display: grid;
+    grid-template-columns: 56% 44%;
+    grid-template-rows: auto auto 1fr;
+    min-height: 531px;
+    overflow: hidden;
+    background: white;
+}
+
+.founder > :not(img) {
+    margin-inline: 35px;
+}
+
+h1 {
+    margin-top: 32px;
+}
+
+.role {
+    margin-block: 18px;
+}
+
+.founder img {
+    grid-area: 1 / 2 / 4 / 3;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: 57% center;
+    transform: scale(1.31);
+    transform-origin: left bottom;
+}
+
+.story {
+    padding-bottom: 30px;
+    line-height: 1.3;
+}
+
+.story p + p {
+    margin-top: 12px;
+}
+
+.goal {
+    font: bold 24px/26px HIbiny, sans-serif;
+    color: var(--blue);
+}
+
+.company {
+    max-width: 1110px;
+    margin: 100px auto;
+    padding: 51.5px 0;
+    background: url("../assets/icons/oval.svg") center / 100% 100% no-repeat;
+    color: #0d0d0d;
+    line-height: 1.3;
+}
+
+.company h2 {
+    letter-spacing: -.01em;
+    margin-bottom: 18px;
+}
+
+.company-details {
+    width: min(76%, 800px);
+    margin: auto;
+}
+
+.company ul {
+    padding-left: 14px;
+}
+
+.company li::marker {
+    font-size: .65em;
+}
+
+.invitation {
+    margin-top: 12px;
+    color: var(--pink);
+    font: 32px/1 HIbiny, sans-serif;
+}
+
+.company-mobile {
+    display: none;
+}
+
+.contact {
+    --field: #f3f6ff;
+    width: min(100%, 800px);
+    margin: auto;
+    padding: 48px 52px 54px;
+    background: white;
+    font-size: 18px;
+    color: #4d4d4d;
+}
+
+.contact h2 {
+    text-align: left;
+    margin-bottom: 48px;
+}
+
+.notice {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px;
+    min-height: 99px;
+    margin-bottom: 13px;
+    border-left: 3px solid var(--pink);
+    background: var(--field);
+    border-radius: 8px;
+}
+
+.notice::before {
+    content: "";
+    flex: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+    background: #dbe4ff url("../assets/icons/info.svg") center / 60% no-repeat;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    min-width: 0;
+}
+
+label > span:first-child {
+    color: var(--pink);
+}
+
+.fields input, textarea {
+    display: block;
+    width: 100%;
+    height: 66px;
+    padding: 0 64px 0 26px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--field) no-repeat right 26px center;
+    font: inherit;
+    color: var(--blue);
+}
+
+input[type="text"] {
+    background-image: url("../assets/icons/user.svg");
+}
+
+input[type="email"] {
+    background-image: url("../assets/icons/mail.svg");
+}
+
+textarea {
+    min-height: 116px;
+    padding: 22px 26px;
+    resize: vertical;
+    font-size: 20px;
+}
+
+textarea::placeholder {
+    color: var(--blue);
+}
+
+.consent {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin: 56px 0 44px;
+    cursor: pointer;
+}
+
+.consent strong {
+    color: black;
+    font-weight: normal;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    flex: none;
+    width: 27px;
+    height: 27px;
+    border: 2px solid #c399ff;
+    border-radius: 6px;
+    margin: 0;
+    cursor: pointer;
+}
+
+input:checked {
+    background: var(--blue);
+    box-shadow: inset 0 0 0 4px white;
+}
+
+.contact button {
+    width: 100%;
+    border: 0;
+    min-height: 66px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+[role="status"]:not(:empty) {
+    margin-top: 16px;
+    overflow-wrap: anywhere;
+}
+
+
+@media (max-width: 1200px) {
+    .founder {
+        font-size: 17px;
+    }
+
+    .founder > :not(img) {
+        margin-inline: 22px;
+    }
+
+    .invitation {
+        font-size: 2.5vw;
+    }
+
+    .company h2 {
+        font-size: 3vw;
+    }
+
+    .company {
+        font-size: 17px;
+    }
+
+    main {
+        margin-bottom: 120px;
+    }
+
+}
+
+@media (max-width: 940px) {
+    main {
+        width: 100%;
+        margin: 0 auto;
+        font-size: 16px;
+    }
+
+    .founder {
+        display: flex;
+        flex-direction: column;
+        padding: 45px 20px 30px;
+        font-size: 16px;
+    }
+
+    .founder > :not(img) {
+        margin-inline: 0;
+    }
+
+    .role {
+        order: -1;
+        margin-block: 0 19px;
+        font-size: 15px;
+    }
+
+    h1 {
+        margin-top: 0;
+        font-size: 31px;
+        line-height: 42px;
+    }
+
+    .founder img {
+        margin: 13px 0;
+        height: auto;
+        aspect-ratio: 320 / 418;
+        max-height: 540px;
+        object-position: 43% center;
+        transform: none;
+    }
+
+    .story {
+        padding: 0;
+        line-height: 1.255;
+    }
+
+    .story p + p {
+        margin-top: 19px;
+    }
+
+    .goal {
+        font: inherit;
+        color: inherit;
+    }
+
+    .company {
+        margin: 0;
+        padding: 29px 20px 30px;
+        background: #eeefec;
+        font-size: 16px;
+        line-height: 1.18;
+    }
+
+    .company h2 {
+        font-size: 26px;
+        line-height: 1.2;
+        margin-bottom: 10px;
+    }
+
+    .company-details {
+        display: none;
+    }
+
+    .company-mobile {
+        display: block;
+    }
+
+    .contact {
+        width: calc(100% - 40px);
+        margin: 32px auto;
+        padding: 28px 16px 39px;
+        min-height: 652px;
+        font-size: 15px;
+    }
+
+    .contact h2 {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .notice {
+        min-height: 96px;
+        padding: 12px;
+        gap: 10px;
+        align-items: flex-start;
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .notice::before {
+        width: 28px;
+        height: 28px;
+        border-radius: 9px;
+    }
+
+    .fields {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .fields input, textarea {
+        height: 46px;
+        margin-top: 7px;
+        padding: 0 46px 0 14px;
+        background-size: 24px;
+        background-position: right 12px center;
+    }
+
+    textarea {
+        min-height: 94px;
+        padding: 12px 14px;
+        font-size: 15px;
+    }
+
+    .consent {
+        align-items: flex-start;
+        gap: 8px;
+        margin: 16px 0 34px;
+        font-size: 14px;
+        min-height: 72px;
+    }
+
+    input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+    }
+
+    .contact button {
+        min-height: 46px;
+        font-size: 14.2px;
+    }
+
+}
