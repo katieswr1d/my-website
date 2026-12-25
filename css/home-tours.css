@@ -110,20 +110,24 @@
     padding-inline: 32px;
 }
 
+
 .popular-tours .tour-actions {
     display: flex;
     margin-top: auto;
     gap: 20px;
     max-width: 656px;
+    width: 100%;
 }
 
 .popular-tours .tour-actions .button {
-    width: auto;
-    margin: 0;
-    flex: 1 1 0;
-    font-size: 20px;
-    min-height: 48px;
-    text-align: center;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    flex: 1 1 0 !important;
+    font-size: 20px !important;
+    min-height: 48px !important;
+    text-align: center !important;
+    padding: 0 24px !important;
 }
 
 /* ===== Адаптив ===== */
@@ -226,13 +230,14 @@
     }
 
     .popular-tours .tour-actions {
-        flex-direction: column;
-        gap: 8px;
-    }
+    flex-direction: column;
+    gap: 8px;
+}
 
-    .popular-tours .tour-actions .button {
-        width: 100%;
-        min-height: 48px;
-        font-size: 16px;
-    }
+.popular-tours .tour-actions .button {
+    width: 100% !important;
+    flex: 0 0 auto !important;
+    min-height: 48px !important;
+    font-size: 16px !important;
+}
 }
