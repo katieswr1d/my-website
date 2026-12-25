@@ -1,1 +1,273 @@
+@font-face {
+    font-family: HIbiny;
+    src: url("../assets/fonts/hibiny-regular.ttf");
+    font-display: swap;
+}
 
+@font-face {
+    font-family: HIbiny;
+    font-weight: bold;
+    src: url("../assets/fonts/hibiny-bold.ttf");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Architexture;
+    src: url("../assets/fonts/architexture.ttf");
+    font-display: swap;
+}
+
+:root {
+    --blue: #2a20cf;
+    --pink: #dc325f;
+    --paper: #f6f6f6;
+    --ink: #242424;
+    --edge: max(5%, (100% - 1296px) / 2);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, h1, h2, h3, ul, ol, figure, p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flow-root;
+    background: var(--paper);
+    color: #404348;
+    font: 20px/1.255 Architexture, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    font-family: HIbiny, sans-serif;
+    color: var(--ink);
+}
+
+h2 {
+    text-align: center;
+    font-size: min(4.45vw, 64px);
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 600px);
+    min-height: 60px;
+    margin: auto;
+    color: white;
+    background: var(--pink);
+    font-size: 26px;
+    letter-spacing: -.3px;
+}
+
+.button-blue {
+    background: var(--blue);
+    font-size: 20px;
+}
+
+.button:hover {
+    filter: brightness(.9);
+}
+
+.site-header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: min(3.33vw, 48px);
+    width: min(93.26%, 1343px);
+    margin: 29px auto 0;
+    min-height: 82px;
+    padding: 0 25px 0 39px;
+    color: black;
+    background: white;
+    white-space: nowrap;
+}
+
+.logo {
+    margin-right: auto;
+    font: 24px HIbiny, sans-serif;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+
+.site-header .button {
+    order: 1;
+    margin: 0;
+    width: 225px;
+    min-height: 46px;
+    font-size: 20px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+nav ul {
+    display: flex;
+    gap: min(1.95vw, 28px);
+    list-style: none;
+    letter-spacing: -.3px;
+}
+
+nav a:hover, nav a[aria-current] {
+    color: var(--pink);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 37px var(--edge);
+    min-height: 161px;
+    color: white;
+    background: var(--blue);
+    font: 20px/1.25 HIbiny, sans-serif;
+}
+
+footer p span {
+    display: block;
+    font-size: 32px;
+}
+
+address {
+    display: grid;
+    gap: 20px;
+    align-content: center;
+    font-style: normal;
+}
+
+address span {
+    margin-left: 24px;
+}
+
+address a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1240px) {
+    .site-header {
+        gap: 16px;
+        padding: 0 16px;
+        font-size: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+}
+@media (max-width: 1100px) {
+    .site-header {
+        width: 100%;
+        margin: 0;
+        min-height: 64px;
+    }
+
+    .site-header .button {
+        order: 0;
+        width: 145px;
+        min-height: 44px;
+        font-size: 14.8px;
+    }
+
+    .site-header .button span, nav {
+        display: none;
+    }
+
+    .logo {
+        font-size: 14.13px;
+        letter-spacing: 3.53px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: url("../assets/icons/menu.svg") center no-repeat;
+        width: 24px;
+        height: 44px;
+        border: 0;
+        cursor: pointer;
+    }
+
+    .menu-toggle[aria-expanded="true"] {
+        background-image: url("../assets/icons/close.svg");
+    }
+
+    .menu-toggle[aria-expanded="true"] + nav {
+        display: block;
+        position: absolute;
+        inset: 100% 0 auto;
+        background: white;
+        border-top: 1px solid #ddd;
+        padding: 7px 20px 13px;
+        max-height: calc(100dvh - 64px);
+        overflow: auto;
+    }
+
+    nav ul {
+        display: block;
+    }
+
+    nav li + li {
+        border-top: 1px solid #ddd;
+    }
+
+    nav a {
+        display: flex;
+        align-items: center;
+        min-height: 49px;
+    }
+
+}
+@media (max-width: 700px) {
+    :root {
+        --edge: 20px;
+    }
+
+    .button {
+        width: min(300px, 100%);
+        min-height: 41px;
+        font-size: 17.94px;
+    }
+
+    footer {
+        flex-direction: column;
+        min-height: 179px;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    footer p span {
+        font-size: 26px;
+    }
+
+    address {
+        gap: 12px;
+    }
+
+}
+@media (max-width: 359px) {
+    .site-header {
+        gap: 6px;
+        padding: 0 10px;
+    }
+
+    .logo {
+        letter-spacing: 2px;
+    }
+
+}

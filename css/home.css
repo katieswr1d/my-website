@@ -1,0 +1,325 @@
+.hero {
+    margin-top: -111px;
+    min-height: min(59.52vw, 857px);
+    padding: min(30.76vw, 443px) var(--edge) 42px;
+    background: #193958 url("../assets/images/home/hero.png") center bottom / cover;
+}
+
+h1 {
+    color: white;
+    text-transform: uppercase;
+    font-size: min(10.42vw, 150px);
+    line-height: 1;
+}
+
+h1 span {
+    display: block;
+    font-size: min(2.78vw, 40px);
+}
+
+.hero .button {
+    margin: min(8.33vw, 120px) 0 0;
+}
+
+.reasons {
+    max-width: 1440px;
+    margin: 120px auto 0;
+    padding: 7px 0 50px;
+    background: url("../assets/icons/trail.svg") center top / 102% auto no-repeat;
+    overflow: clip;
+}
+
+.photos {
+    display: flex;
+    justify-content: space-between;
+    width: 77%;
+    margin: min(6.6vw, 95px) auto 0;
+}
+
+figure {
+    width: 29%;
+    padding: 1.65%;
+    background: #eee url("../assets/images/home/paper.png") center / cover;
+    transform: rotate(7deg);
+    font-size: min(1.05vw, 15px);
+    line-height: 1.15;
+}
+
+figure:nth-child(2) {
+    transform: rotate(11deg);
+}
+
+figure:last-child {
+    transform: rotate(-7.6deg);
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+figcaption {
+    margin-top: 10px;
+}
+
+.stats {
+    margin: 195px auto 0;
+    text-align: center;
+}
+
+.stats ul {
+    display: flex;
+    justify-content: space-between;
+    width: min(90%, 1038px);
+    margin: 0 auto 80px;
+    list-style: none;
+}
+
+.stats strong {
+    display: block;
+    color: var(--blue);
+    font: bold 96px/1.1 HIbiny, sans-serif;
+}
+
+.booking {
+    margin: 238px auto 355px;
+    max-width: 1440px;
+}
+
+.booking ol {
+    display: grid;
+    grid-template-columns: 52% 44%;
+    grid-template-rows: 140px 136px 154px 147px auto;
+    font-size: min(1.34vw, 19px);
+    justify-content: space-between;
+    min-height: 708px;
+    margin: 40px auto 60px;
+    padding: 0 9.5%;
+    list-style: none;
+    counter-reset: step;
+    background: url("../assets/icons/route.svg") center 6px / 91% calc(100% - 17px) no-repeat, url("../assets/icons/line.svg") center 16px / 91% calc(100% - 17px) no-repeat;
+}
+
+.booking li {
+    counter-increment: step;
+    padding-left: 62px;
+    position: relative;
+    max-width: 540px;
+    grid-column: 1;
+    align-self: start;
+}
+
+.booking li:where(:first-child) {
+    max-width: 470px;
+}
+
+.booking li:where(:nth-child(even)) {
+    grid-column: 2;
+    padding-left: 78px;
+}
+
+@media (min-width: 1101px) {
+    .booking li:nth-child(2) {
+        grid-row: 2;
+    }
+
+    .booking li:nth-child(3) {
+        grid-row: 3;
+    }
+
+    .booking li:nth-child(4) {
+        grid-row: 4;
+    }
+
+    .booking li:last-child {
+        grid-row: 5;
+    }
+}
+
+.booking li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: -12px;
+    color: var(--pink);
+    font: bold 96px/1 HIbiny, sans-serif;
+}
+
+h3 {
+    font-size: 32px;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 1100px) {
+    .hero {
+        margin-top: 0;
+    }
+
+    .booking ol {
+        background: none;
+        display: block;
+        font-size: 18px;
+        max-width: 700px;
+    }
+
+    .booking ol li {
+        padding-left: 62px;
+        max-width: none;
+        margin-bottom: 36px;
+    }
+
+    .stats ul {
+        font-size: 16px;
+    }
+
+    .stats strong {
+        font-size: 72px;
+    }
+
+    .booking {
+        margin: 120px auto;
+    }
+
+    figure {
+        font-size: 13px;
+    }
+
+}
+@media (max-width: 700px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        min-height: 500px;
+        padding: 28px var(--edge);
+        background-image: linear-gradient(#060e2400 45%, #060e24d1), url("../assets/images/home/mobile.png");
+    }
+
+    h1 {
+        font-size: min(18.75vw, 85px);
+        line-height: 1.16;
+    }
+
+    h1 span {
+        font-size: 23.2px;
+    }
+
+    .hero .button {
+        width: fit-content;
+        padding: 0 28px;
+        min-height: 48px;
+        margin-top: 22px;
+        font-size: 17px;
+    }
+
+    .reasons {
+        margin-top: 0;
+        padding: 40px 20px 53px;
+        background: url("../assets/icons/mobile-line.svg") center 80px / 100% auto no-repeat;
+    }
+
+    h2 {
+        font-size: min(7vw, 34px);
+        line-height: 1.255;
+    }
+
+    .photos {
+        display: grid;
+        gap: 45px;
+        width: min(100%, 320px);
+        margin: 40px auto 14px;
+    }
+
+    figure {
+        width: min(96%, 290px);
+        padding: 12px;
+        transform: rotate(-2.5deg);
+        font-size: 15px;
+        background: white;
+        border: 1px solid #e0e2dd;
+    }
+
+    figure:nth-child(2) {
+        justify-self: end;
+        transform: rotate(2.5deg);
+        font-size: 14.4px;
+    }
+
+    figure:last-child {
+        transform: rotate(-2deg);
+        font-size: 13.275px;
+    }
+
+    figure img {
+        aspect-ratio: 266 / 237;
+    }
+
+    figcaption {
+        min-height: 60px;
+    }
+
+    .stats {
+        margin: 0 20px;
+        padding: 50px 0 38px;
+        border-block: 1px solid #d9dbd1;
+    }
+
+    .stats ul {
+        display: grid;
+        gap: 26px;
+        width: 100%;
+        font-size: 17.2px;
+        margin-bottom: 41px;
+    }
+
+    .stats strong {
+        font-size: 59.52px;
+        margin-bottom: 10px;
+    }
+
+    .booking {
+        margin: 29px 20px 41px;
+    }
+
+    .booking h2 {
+        font-size: min(5.94vw, 30px);
+    }
+
+    .booking ol {
+        padding: 0;
+        margin: 29px auto 24px;
+        min-height: 0;
+    }
+
+    .booking ol li {
+        padding: 0 0 17px;
+        margin: 0 0 19px;
+        font-size: 14.44px;
+    }
+
+    .booking ol li + li {
+        border-top: 1px solid #eeefec;
+        padding-top: 19px;
+        margin-top: -19px;
+    }
+
+    .booking li::before {
+        position: static;
+        float: left;
+        font-size: 46.08px;
+        width: 36px;
+    }
+
+    h3 {
+        line-height: 46px;
+        font-size: 24.64px;
+    }
+
+    .booking p {
+        clear: both;
+    }
+
+}
