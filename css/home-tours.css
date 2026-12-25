@@ -7,8 +7,8 @@
     margin: 195px auto 0;
 }
 
-.popular-tours h2 {
-    /* заголовок секции наследует глобальный h2 из home.css */
+.popular-tours > h2 {
+    /* заголовок секции «Самые популярные туры» — наследует глобальный h2 */
     margin-bottom: 0;
 }
 
@@ -72,14 +72,17 @@
     text-transform: none;
 }
 
-/* Заголовок карточки — <h2>, перебиваем глобальный h2 из home.css */
-.popular-tours .tour h2 {
-    margin: 32px 0 28px;
-    text-align: left;
-    text-transform: none;
-    font-size: 40px;
-    line-height: 1;
-    color: var(--ink);
+/* ===== Заголовки карточек: «Край земли…» и «Арктика на контрастах…» ===== */
+
+.popular-tours .tour .tour-info h2 {
+    margin: 32px 0 28px !important;
+    text-align: left !important;
+    text-transform: none !important;
+    font-size: 40px !important;
+    line-height: 1 !important;
+    color: var(--ink) !important;
+    font-family: HIbiny, sans-serif !important;
+    font-weight: normal;
 }
 
 .popular-tours .description {
@@ -149,8 +152,8 @@
         padding-inline: 14px;
     }
 
-    .popular-tours .tour h2 {
-        font-size: 34px;
+    .popular-tours .tour .tour-info h2 {
+        font-size: 34px !important;
     }
 
     .popular-tours .tour-actions .button {
@@ -204,10 +207,10 @@
         font-size: 13px;
     }
 
-    .popular-tours .tour h2 {
-        margin: 12px 0;
-        font-size: 26px;
-        line-height: 1.255;
+    .popular-tours .tour .tour-info h2 {
+        margin: 12px 0 !important;
+        font-size: 26px !important;
+        line-height: 1.255 !important;
     }
 
     .popular-tours .tags {
