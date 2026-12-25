@@ -8,7 +8,7 @@
 }
 
 .popular-tours h2 {
-    /* заголовок наследует глобальный h2 из home.css — не перебиваем */
+    /* заголовок секции наследует глобальный h2 из home.css */
     margin-bottom: 0;
 }
 
@@ -27,7 +27,7 @@
 }
 
 .popular-tours .tour + .tour {
-    margin-top: 0; /* расстояние задаёт gap у .popular-tours-list */
+    margin-top: 0;
 }
 
 .popular-tours .tour img {
@@ -72,13 +72,14 @@
     text-transform: none;
 }
 
-/* В карточках на главной заголовок — <h3>, а в tours.css стили были под .tour h2 */
-.popular-tours .tour h3 {
+/* Заголовок карточки — <h2>, перебиваем глобальный h2 из home.css */
+.popular-tours .tour h2 {
     margin: 32px 0 28px;
     text-align: left;
     text-transform: none;
     font-size: 40px;
     line-height: 1;
+    color: var(--ink);
 }
 
 .popular-tours .description {
@@ -114,6 +115,9 @@
 }
 
 .popular-tours .tour-actions .button {
+    width: auto;
+    margin: 0;
+    flex: 0 1 auto;
     font-size: 20px;
     min-height: 48px;
     text-align: center;
@@ -145,7 +149,7 @@
         padding-inline: 14px;
     }
 
-    .popular-tours .tour h3 {
+    .popular-tours .tour h2 {
         font-size: 34px;
     }
 
@@ -200,7 +204,7 @@
         font-size: 13px;
     }
 
-    .popular-tours .tour h3 {
+    .popular-tours .tour h2 {
         margin: 12px 0;
         font-size: 26px;
         line-height: 1.255;
