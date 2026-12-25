@@ -69,7 +69,7 @@ figure img {
 .program {
     padding: 0 2% 147px;
     background: url("../assets/images/teriberka/path.svg") -4vw 55% / 60% auto no-repeat,
-        url("../assets/images/teriberka/route.svg") center max(-39vw, -562px) / 100% auto no-repeat,
+        var(--program-route, url("../assets/images/teriberka/route.svg")) center var(--route-offset, max(-39vw, -562px)) / 100% auto no-repeat,
         url("../assets/images/teriberka/bend.svg") right 6% bottom 31% / 49% auto no-repeat,
         url("../assets/images/teriberka/boat.svg") 76% 94% / 23% auto no-repeat;
 }
@@ -306,4 +306,59 @@ article:last-child .snapshot {
         display: inline;
     }
 
+}
+
+/* Арктика на контрастах */
+@media (min-width: 761px) {
+    .arctic {
+        --program-route: url("../assets/images/arctic/route.svg");
+        --route-offset: max(-27vw, -389px);
+        margin-bottom: 154px;
+    }
+
+    .arctic .tour-photos {
+        margin-top: 33px;
+        margin-bottom: 34px;
+        background-image: url("../assets/images/arctic/line.svg");
+        background-position: center 78px;
+    }
+
+    .arctic .program {
+        padding-top: 137px;
+        padding-bottom: 58px;
+    }
+
+    .arctic .program h2 {
+        margin-left: 3.2%;
+    }
+}
+
+@media (min-width: 1051px) {
+    .arctic .intro {
+        min-height: 454px;
+        background-image: url("../assets/images/arctic/intro.svg");
+    }
+
+    .arctic .days article:last-child {
+        margin-top: -130px;
+    }
+
+    .arctic article:first-child .snapshot {
+        top: -25%;
+        left: 142%;
+    }
+
+    .arctic article:nth-child(2) .snapshot {
+        top: 40%;
+    }
+}
+
+@media (max-width: 760px) {
+    .arctic .intro p {
+        line-height: 1.25;
+    }
+
+    .arctic .days article {
+        line-height: 1.206;
+    }
 }
