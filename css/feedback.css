@@ -39,11 +39,16 @@ article + article {
     margin-top: 60px;
 }
 
-article img {
+article video {
     display: block;
     width: 100%;
     aspect-ratio: 383 / 488;
     object-fit: cover;
+}
+
+article video.started {
+    object-fit: contain;
+    background: black;
 }
 
 .review {
@@ -92,7 +97,7 @@ blockquote {
         grid-template-columns: 35% 1fr;
     }
 
-    article img {
+    article video {
         height: 100%;
         min-height: 0;
     }
@@ -132,7 +137,7 @@ blockquote {
         display: block;
     }
 
-    article img {
+    article video {
         height: auto;
         aspect-ratio: 320 / 408;
     }
