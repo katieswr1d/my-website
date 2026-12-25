@@ -25,4 +25,4 @@ function closeOutsideMenu(event) {
 
 document.addEventListener('click', closeOutsideMenu);
 document.addEventListener('focusin', closeOutsideMenu);
-window.matchMedia('(max-width: 1100px)').addEventListener('change', () => toggleMenu(false));
+window.matchMedia('(max-width: 700px)').addEventListener('change', () => toggleMenu(false));

@@ -32,14 +32,16 @@ h1 span {
 .photos {
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
     width: 77%;
     margin: min(6.6vw, 95px) auto 0;
 }
 
 figure {
     width: 29%;
+    min-width: 0;
     padding: 1.65%;
-    background: #eee url("../assets/images/home/paper.png") center / cover;
+    background: #eee;
     transform: rotate(7deg);
     font-size: min(1.05vw, 15px);
     line-height: 1.15;
@@ -183,8 +185,21 @@ h3 {
         margin: 120px auto;
     }
 
+    .photos {
+        width: 90%;
+    }
+
     figure {
+        transform: rotate(4deg);
         font-size: 13px;
+    }
+
+    figure:nth-child(2) {
+        transform: rotate(5deg);
+    }
+
+    figure:last-child {
+        transform: rotate(-4deg);
     }
 
 }
@@ -227,7 +242,7 @@ h3 {
     }
 
     .photos {
-        display: grid;
+        flex-direction: column;
         gap: 45px;
         width: min(100%, 320px);
         margin: 40px auto 14px;
@@ -243,7 +258,7 @@ h3 {
     }
 
     figure:nth-child(2) {
-        justify-self: end;
+        align-self: flex-end;
         transform: rotate(2.5deg);
         font-size: 14.4px;
     }
