@@ -120,7 +120,7 @@
 .popular-tours .tour-actions .button {
     width: auto;
     margin: 0;
-    flex: 0 1 auto;
+    flex: 1 1 0;
     font-size: 20px;
     min-height: 48px;
     text-align: center;
