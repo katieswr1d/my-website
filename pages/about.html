@@ -1,1 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О нас — Young &amp; Arctic</title>
+    <link rel="icon" href="data:,">
+    <meta name="description" content="Иосиф Джанаев и команда Young &amp; Arctic. Путешествия в Мурманск и Териберку в мини-группах.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/about.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="../index.html" aria-label="Young & Arctic — главная">Young &amp; Arctic</a>
+        <a class="button" href="form.html">Забронировать<span>&nbsp;тур</span></a>
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню"></button>
+        <nav id="navigation" aria-label="Основное меню">
+            <ul>
+                <li><a href="about.html" aria-current="page">О нас</a></li>
+                <li><a href="tours.html">Туры</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="map.html">Карта</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="founder">
+            <h1>Иосиф Джанаев</h1>
+            <p class="role">Основатель Young &amp; Arctic</p>
+            <img src="../assets/images/about/founder.jpg" alt="Иосиф в жёлтой куртке на заснеженной дороге под северным сиянием">
+            <div class="story">
+                <p>Привет! Меня зовут Иосиф — и я хочу исполнять мечты</p>
+                <p>Каждый из нас хотя бы раз в жизни мечтал оказаться под северным небом и увидеть, как над головой танцует настоящее северное сияние. Мечтал почувствовать настоящий северный воздух, выбраться из рутины, сделать глубокий вдох и позволить себе новое приключение.</p>
+                <p>Я родился на Севере и знаю его так, как знают дом. И поэтому я создаю самые доступные, молодежные и атмосферные поездки в Мурманск — чтобы любой мог позволить себе увидеть магию Севера.</p>
+                <p class="goal">Моя цель простая: делать мечты реальностью!</p>
+                <p>Если ты давно хочешь отправиться в русскую Арктику — добро пожаловать! Здесь начинается твой путь.</p>
+            </div>
+        </section>
 
+        <section class="company">
+            <h2>Мурманск - это не только киты. Это еще и мы.</h2>
+            <div class="company-details">
+                <p>Мы — Young and Arctic. Молодые, дерзкие и безнадёжно влюблённые в Север.</p>
+                <p>Возим только в мини-группах: настоящий разговор и настоящий холод лучше делить с небольшой компанией.</p>
+                <p>Не просто обзорная экскурсия:</p>
+                <ul>
+                    <li>Поймать волну в Баренцевом море</li>
+                    <li>Найти идеальный кадр сияния</li>
+                    <li>Замёрзнуть так, чтобы вспоминать это всю жизнь</li>
+                </ul>
+                <p class="invitation">Поехали с нами в Териберку?<br>Покажем её с той стороны, которую не знает ни один навигатор.</p>
+            </div>
+            <p class="company-mobile">Мы — Young and Arctic. Молодые, дерзкие и безнадёжно влюблённые в Север. Мы возим только в мини-группах. Потому что настоящий разговор и настоящий холод надо делить на маленьких. В наших турах нет пункта «обзорная экскурсия по городу». Зато есть пункты «поймать волну в Баренцевом море», «найти идеальный кадр сияния» и «замёрзнуть так, чтобы вспоминать это всю жизнь». Мы знаем Териберку так, как её не знает ни один навигатор. И мы покажем её вам. Если вы, конечно, не боитесь немного замёрзнуть.</p>
+        </section>
+
+        <form class="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Увидеть максимум с нами</h2>
+            <p class="notice">Оставьте ваш номер телефона или email.<br>Мы свяжемся с вами для уточнения деталей</p>
+            <div class="fields">
+                <label>Ваше имя <span>*</span>
+                    <input type="text" autocomplete="name" required>
+                </label>
+                <label>E-mail <span>*</span>
+                    <input type="email" autocomplete="email" required>
+                </label>
+            </div>
+            <label>Комментарий <span>*</span>
+                <textarea placeholder="Введите текст" required></textarea>
+            </label>
+            <label class="consent">
+                <input type="checkbox" required>
+                <span>Этот сайт использует антиспам фильтр. Оставляя комментарий, вы соглашаетесь с <strong>Политикой конфиденциальности</strong>.</span>
+            </label>
+            <button type="submit" class="button button-blue" disabled>Отправить</button>
+            <p role="status"></p>
+        </form>
+    </main>
+    <footer>
+        <p><span>Young &amp; Arctic</span>2026, All Rights Reserved</p>
+        <address>
+            <a href="tel:+79643659755">Tel <span>+7 (964) 365-97-55</span></a>
+            <a href="mailto:hi@youngandarctic.ru">Mail <span>hi@youngandarctic.ru</span></a>
+        </address>
+    </footer>
+</body>
+</html>
