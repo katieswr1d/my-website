@@ -1,0 +1,228 @@
+@media (min-width: 1101px) {
+    .site-header {
+        margin-top: 24px;
+    }
+}
+
+main {
+    width: min(93.33%, 1344px);
+    margin: 108px auto 112px;
+    color: black;
+}
+
+h1, h2 {
+    color: black;
+    font-size: 40px;
+    line-height: 1;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+main > p {
+    max-width: 800px;
+    margin: 39px 0 64px;
+}
+
+.map {
+    position: relative;
+    aspect-ratio: 1344 / 1084;
+    overflow: hidden;
+}
+
+.map img {
+    position: absolute;
+    width: 190%;
+    height: 152.48%;
+    top: -28.37%;
+    left: -55%;
+}
+
+main button {
+    cursor: pointer;
+    color: black;
+}
+
+.map button {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: clamp(18px, 2.4vw, 32px);
+    aspect-ratio: 1;
+    padding: 0;
+    border: 2px solid red;
+    border-radius: 50%;
+    background: white url("../assets/icons/pin.svg") center / 64% auto no-repeat;
+}
+
+.map button:hover, .map button:focus-visible {
+    outline: 3px solid var(--blue);
+}
+
+.murmansk {
+    left: 32.3%;
+    top: 23.9%;
+}
+
+.teriberka {
+    left: 46.5%;
+    top: 19.1%;
+}
+
+.kirovsk {
+    left: 36.5%;
+    top: 55.65%;
+}
+
+.khibiny {
+    left: 38.3%;
+    top: 52.6%;
+}
+
+.places, .description a:last-child {
+    display: none;
+}
+
+html:has(dialog[open]) {
+    overflow: hidden;
+}
+
+dialog {
+    width: min(93.33%, 1344px);
+    max-width: 100%;
+    max-height: 95dvh;
+    padding: 0;
+    border: none;
+    color: #404348;
+    background: var(--paper);
+}
+
+dialog::backdrop {
+    background: #293858;
+}
+
+dialog[open] {
+    display: grid;
+    grid-template-columns: 56.55% 1fr;
+    min-height: min(543px, 95dvh);
+}
+
+.close {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: white url("../assets/icons/close.svg") center no-repeat;
+}
+
+dialog img {
+    grid-area: 1 / 2;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    contain: size;
+}
+
+.description {
+    padding: 36px 35px 55px;
+    display: flex;
+    flex-direction: column;
+}
+
+.description p {
+    margin-top: 24px;
+}
+
+.description ul {
+    list-style: none;
+    padding-bottom: 24px;
+}
+
+.description li::before {
+    content: "- ";
+}
+
+.description a {
+    width: min(355px, 100%);
+    min-height: 52px;
+    margin: auto 0 0;
+}
+
+@media (max-width: 800px) {
+    main {
+        width: calc(100% - 40px);
+        margin: 32px auto 44px;
+        font-size: 17.28px;
+    }
+
+    h1 {
+        font-size: 30.4px;
+    }
+
+    main > p {
+        margin: 12px 0 24px;
+    }
+
+    .map button {
+        border: none;
+        background-color: transparent;
+        width: 4%;
+        background-size: 74% auto;
+        margin-top: -1.7%;
+    }
+
+    .places {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 10%;
+        margin-top: 20px;
+    }
+
+    .places button {
+        border: 1px solid #cfd4c4;
+        background: white;
+        min-height: 44px;
+        font: bold 17px HIbiny, sans-serif;
+    }
+
+    dialog[open] {
+        display: block;
+        width: min(100%, 520px);
+        max-height: 100dvh;
+        min-height: 0;
+    }
+
+    dialog img {
+        display: block;
+        height: auto;
+        aspect-ratio: 360 / 248;
+    }
+
+    .description {
+        padding: 18px 20px 26px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    .description p {
+        margin-top: 14px;
+    }
+
+    .description ul {
+        padding-bottom: 20px;
+    }
+
+    .description a {
+        display: none;
+    }
+
+    .description a:last-child {
+        display: flex;
+        width: 100%;
+        font-size: 18px;
+    }
+}
