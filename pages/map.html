@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Карта путешествий — Young &amp; Arctic</title>
+    <link rel="icon" href="data:,">
+    <meta name="description" content="Карта путешествий по Кольскому полуострову. Мурманск, Териберка, Кировск и Хибины.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/map.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/map.js" defer></script>
+</head>
+<body>
+    <!-- Yandex.Metrika counter -->
+    <script>
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {
+                if (document.scripts[j].src === r) { return; }
+            }
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115702382', 'ym');
+
+        ym(115702382, 'init', {
+            ssr: true,
+            webvisor: true,
+            clickmap: true,
+            ecommerce: "dataLayer",
+            referrer: document.referrer,
+            url: location.href,
+            accurateTrackBounce: true,
+            trackLinks: true
+        });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/115702382" style="position:absolute; left:-9999px;" alt=""></div>
+    </noscript>
+    <!-- /Yandex.Metrika counter -->
+    <header class="site-header">
+        <a class="logo" href="../index.html" aria-label="Young & Arctic — главная">Young &amp; Arctic</a>
+        <a class="button" href="form.html">Забронировать<span>&nbsp;тур</span></a>
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню"></button>
+        <nav id="navigation" aria-label="Основное меню">
+            <ul>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="tours.html">Туры</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="map.html" aria-current="page">Карта</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Где мы вас возим</h1>
+        <p>Четыре точки на карте Кольского полуострова, и каждая из них меняет представление о Севере. Кликайте на метки, читайте описания и выбирайте, куда хотите попасть.</p>
+
+        <div class="map">
+            <img src="../assets/images/map/kola.png" alt="Карта Кольского полуострова">
+            <button class="murmansk" aria-label="МУРМАНСК" aria-haspopup="dialog" aria-controls="murmansk"></button>
+            <button class="teriberka" aria-label="ТЕРИБЕРКА" aria-haspopup="dialog" aria-controls="teriberka"></button>
+            <button class="kirovsk" aria-label="КИРОВСК" aria-haspopup="dialog" aria-controls="kirovsk"></button>
+            <button class="khibiny" aria-label="ХИБИНЫ" aria-haspopup="dialog" aria-controls="khibiny"></button>
+        </div>
+        <div class="places">
+            <button aria-haspopup="dialog" aria-controls="murmansk">МУРМАНСК</button>
+            <button aria-haspopup="dialog" aria-controls="teriberka">ТЕРИБЕРКА</button>
+            <button aria-haspopup="dialog" aria-controls="kirovsk">КИРОВСК</button>
+            <button aria-haspopup="dialog" aria-controls="khibiny">ХИБИНЫ</button>
+        </div>
+
+        <dialog id="murmansk" aria-labelledby="murmansk-title">
+            <button class="close" aria-label="Закрыть"></button>
+            <img src="../assets/images/map/murmansk.jpg" alt="Уличный термометр на фасаде дома в Мурманске">
+            <div class="description">
+                <h2 id="murmansk-title">МУРМАНСК</h2>
+                <p>Мурманск — это точка входа в Арктику. Самый большой город за полярным кругом и единственный город-герой в Заполярье. Здесь начинаются<br> все наши туры: мы встречаем вас в аэропорту или на вокзале и сразу показываем город с его суровой, но честной стороны.</p>
+                <p>Что смотреть:</p>
+                <ul>
+                    <li>Ледокол «Ленин»</li>
+                    <li>Мемориал «Алёша»</li>
+                    <li>Рыбный рынок</li>
+                    <li>Проспект Ленина</li>
+                </ul>
+                <a class="button button-blue" href="tour2.html">Смотреть тур</a>
+                <a class="button button-blue" href="tours.html">Посетить это место</a>
+            </div>
+        </dialog>
+
+        <dialog id="teriberka" aria-labelledby="teriberka-title">
+            <button class="close" aria-label="Закрыть"></button>
+            <img src="../assets/images/map/teriberka.jpg" alt="Дом на каменистом побережье Териберки">
+            <div class="description">
+                <h2 id="teriberka-title">ТЕРИБЕРКА</h2>
+                <p>Териберка — это место, где заканчивается земля и начинается бескрайнее Баренцево море. Ржавые корабли, торчащие из воды, огромные круглые камни на берегу, водопад, падающий прямо в океан — здесь каждый кадр как из фильма.</p>
+                <p>Что смотреть:</p>
+                <ul>
+                    <li>Кладбище кораблей</li>
+                    <li>Пляж «Яйца дракона»</li>
+                    <li>Териберский водопад</li>
+                    <li>Заброшенный порт</li>
+                </ul>
+                <a class="button button-blue" href="tour1.html">Смотреть тур</a>
+                <a class="button button-blue" href="tours.html">Посетить это место</a>
+            </div>
+        </dialog>
+
+        <dialog id="kirovsk" aria-labelledby="kirovsk-title">
+            <button class="close" aria-label="Закрыть"></button>
+            <img src="../assets/images/map/kirovsk.jpg" alt="Дорога в Кировске на фоне осенних гор">
+            <div class="description">
+                <h2 id="kirovsk-title">КИРОВСК</h2>
+                <p>Кировск — это маленький город, зажатый между Хибинами и озером. Его называют воротами в горы. Здесь начинаются все треккинговые и горнолыжные маршруты. А ещё это один из самых атмосферных городов Заполярья: зимой он утопает в снегу, а летом — в зелени и солнце.</p>
+                <p>Что смотреть:</p>
+                <ul>
+                    <li>Ботанический сад</li>
+                    <li>Музей «Апатит»</li>
+                    <li>Горнолыжный комплекс</li>
+                    <li>Озеро Малый Вудъявр</li>
+                </ul>
+                <a class="button button-blue" href="tour2.html">Смотреть тур</a>
+                <a class="button button-blue" href="tours.html">Посетить это место</a>
+            </div>
+        </dialog>
+
+        <dialog id="khibiny" aria-labelledby="khibiny-title">
+            <button class="close" aria-label="Закрыть"></button>
+            <img src="../assets/images/map/khibiny.jpg" alt="Квадроциклы у подножия Хибин">
+            <div class="description">
+                <h2 id="khibiny-title">ХИБИНЫ</h2>
+                <p>Хибины — это крупнейший горный массив Кольского полуострова, который возвышается над тундрой. Здесь находится все от подземных богатств до суровых перевалов. Это край, где можно увидеть полярное сияние прямо над заснеженными склонами, а летом — долгие солнечные ночи.</p>
+                <p>Что смотреть:</p>
+                <ul>
+                    <li>Перевал Кукисвумчорр</li>
+                    <li>Озеро Академическое</li>
+                    <li>Водопад Красивый</li>
+                    <li>База КСС</li>
+                </ul>
+                <a class="button button-blue" href="tour2.html">Смотреть тур</a>
+                <a class="button button-blue" href="tours.html">Посетить это место</a>
+            </div>
+        </dialog>
+    </main>
+    <footer>
+        <p><span>Young &amp; Arctic</span>2026, All Rights Reserved</p>
+        <address>
+            <a href="tel:+79643659755">Tel <span>+7 (964) 365-97-55</span></a>
+            <a href="mailto:hi@youngandarctic.ru">Mail <span>hi@youngandarctic.ru</span></a>
+        </address>
+    </footer>
+</body>
+</html>
