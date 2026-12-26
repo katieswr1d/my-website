@@ -114,5 +114,21 @@
             <a href="mailto:hi@youngandarctic.ru">Mail <span>hi@youngandarctic.ru</span></a>
         </address>
     </footer>
+    <script>
+document.querySelectorAll('a.button[href="form.html"]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        if (typeof ym === 'function') {
+            ym(115702382, 'reachGoal', 'click_book_tour');
+        }
+    });
+});
+</script>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    if (typeof ym === 'function') {
+        ym(115702382, 'reachGoal', 'page_tour');
+    }
+});
+</script>
 </body>
 </html>
